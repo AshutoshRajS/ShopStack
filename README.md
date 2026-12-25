@@ -82,3 +82,6 @@ Public registration always creates a `customer`; never accept a role from the re
 | GET | `/api/orders` | Admin, manager |
 | PATCH | `/api/orders/:id/status` | Admin, manager |
 | GET | `/api/users` | Admin |
+
+## Main Page
+![alt text](image.png)
